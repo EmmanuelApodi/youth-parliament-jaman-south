@@ -1,6 +1,7 @@
 node_modules/
 dist/
 node-v*-win-x64/
+gh.msi
 .env
 .env.local
 *.log

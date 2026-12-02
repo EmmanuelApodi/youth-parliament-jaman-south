@@ -1,0 +1,9 @@
+const router=require('express').Router()
+const {ContactEnquiry}=require('../models/Generic')
+const {auth,authorize}=require('../middleware/auth')
+const {sendEmail}=require('../services/email')
+router.post('/',async(req,res,next)=>{try{const {fullName,email,phone='',subject,message}=req.body;if(!fullName||!email||!subject||!message)return res.status(400).json({message:'Please complete all required fields'});const item=await ContactEnquiry.create({fullName,email,phone,subject,message});const html=`<h2>New website enquiry</h2><p><b>From:</b> ${fullName}</p><p><b>Email:</b> ${email}</p><p><b>Subject:</b> ${subject}</p><p>${message}</p>`;const notification=await sendEmail({to:process.env.ADMIN_NOTIFICATION_EMAIL||process.env.BREVO_SENDER_EMAIL,subject:`Website enquiry: ${subject}`,html});await sendEmail({to:email,subject:'We received your message',html:'<h2>Thank you for contacting Youth Parliament – Jaman South.</h2><p>Your message has been received. We will respond as appropriate.</p>'});res.status(201).json({message:'Enquiry submitted',emailAccepted:notification.accepted,id:item._id})}catch(e){next(e)}})
+router.get('/',auth,authorize('super_admin','administrator','editor'),async(req,res,next)=>{try{const status=req.query.status;const query=status?{status}:{};res.json(await ContactEnquiry.find(query).sort({createdAt:-1}).limit(200))}catch(e){next(e)}})
+router.patch('/:id',auth,authorize('super_admin','administrator','editor'),async(req,res,next)=>{try{const item=await ContactEnquiry.findByIdAndUpdate(req.params.id,{status:req.body.status},{new:true,runValidators:true});if(!item)return res.status(404).json({message:'Enquiry not found'});res.json(item)}catch(e){next(e)}})
+router.delete('/:id',auth,authorize('super_admin','administrator'),async(req,res,next)=>{try{await ContactEnquiry.findByIdAndDelete(req.params.id);res.status(204).end()}catch(e){next(e)}})
+module.exports=router

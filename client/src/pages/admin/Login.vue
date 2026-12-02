@@ -1,0 +1,6 @@
+<script setup>
+import {ref} from 'vue';import axios from 'axios';import {useRouter} from 'vue-router'
+const router=useRouter();const api=import.meta.env.VITE_API_URL||'http://localhost:5000/api';const form=ref({email:'',password:''});const error=ref('')
+async function login(){error.value='';try{const {data}=await axios.post(`${api}/auth/login`,form.value);localStorage.setItem('yp_token',data.token);localStorage.setItem('yp_user',JSON.stringify(data.user));router.push('/admin')}catch(e){error.value=e.response?.data?.message||'Login failed.'}}
+</script>
+<template><main class="grid min-h-screen place-items-center bg-institutional-900 px-5"><form class="w-full max-w-md rounded-2xl bg-white p-8 shadow-2xl" @submit.prevent="login"><RouterLink to="/" class="text-xs font-bold uppercase tracking-widest text-gold-500">Youth Parliament</RouterLink><h1 class="mt-3 font-display text-3xl text-institutional-900">Administrator Login</h1><label class="mt-8 block text-sm font-bold">Email<input v-model="form.email" type="email" class="field" required/></label><label class="mt-5 block text-sm font-bold">Password<input v-model="form.password" type="password" class="field" required/></label><button class="btn-primary mt-6 w-full">Sign In</button><p v-if="error" class="mt-4 text-sm font-bold text-red-700">{{error}}</p></form></main></template>

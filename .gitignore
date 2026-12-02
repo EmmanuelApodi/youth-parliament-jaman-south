@@ -1,0 +1,8 @@
+node_modules/
+dist/
+node-v*-win-x64/
+.env
+.env.local
+*.log
+server/uploads/*
+!server/uploads/.gitkeep

@@ -1,0 +1,2 @@
+<script setup>import SiteLayout from '../layouts/SiteLayout.vue'</script>
+<template><SiteLayout><section class="grid min-h-[500px] place-items-center"><div class="text-center"><p class="text-gold-500">404 — Page unavailable</p><h1 class="mt-3 font-display text-5xl text-institutional-900">This page could not be found.</h1><RouterLink to="/" class="btn-primary mt-8">Return Home</RouterLink></div></section></SiteLayout></template>

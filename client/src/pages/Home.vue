@@ -1,6 +1,25 @@
 <script setup>
+import { onMounted, ref } from 'vue'
+import axios from 'axios'
 import SiteLayout from '../layouts/SiteLayout.vue'
 import { ArrowRight, Users, Landmark, HeartHandshake, CalendarDays } from 'lucide-vue-next'
+
+const api = import.meta.env.VITE_API_URL || 'http://localhost:5000/api'
+const youthMp = ref({
+  fullName: 'EMMANUEL APODI',
+  title: 'Youth Member of Parliament',
+  welcomeMessage: ''
+})
+const messageLoadFailed = ref(false)
+
+onMounted(async () => {
+  try {
+    const { data } = await axios.get(`${api}/youth-mp`)
+    if (data) youthMp.value = { ...youthMp.value, ...data }
+  } catch {
+    messageLoadFailed.value = true
+  }
+})
 </script>
 
 <template>
@@ -29,6 +48,28 @@ import { ArrowRight, Users, Landmark, HeartHandshake, CalendarDays } from 'lucid
       <div class="container-site grid items-center gap-12 lg:grid-cols-2">
         <div><p class="eyebrow">Who we are</p><h2 class="heading">A platform for participation, purpose and progress.</h2><p class="mt-6 leading-8 text-stone-600">Youth Parliament – Jaman South Constituency is designed to amplify the voices of young people, nurture leadership, and encourage meaningful civic participation across our communities.</p><p class="mt-4 leading-8 text-stone-600">We connect youth with opportunities, institutions and partners that support education, enterprise, advocacy and community development.</p><RouterLink to="/about" class="btn-primary mt-8">Discover Our Story <ArrowRight :size="18"/></RouterLink></div>
         <div class="relative"><img class="h-[480px] w-full rounded-2xl object-cover shadow-xl" src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=85" alt="Youth leaders collaborating"/><div class="absolute -bottom-6 -left-4 max-w-[230px] rounded-xl bg-gold-500 p-5 text-institutional-900 shadow-xl sm:left-[-24px]"><p class="font-display text-3xl">Together</p><p class="mt-1 text-sm font-semibold">We shape a stronger constituency.</p></div></div>
+      </div>
+    </section>
+
+    <section v-if="youthMp?.welcomeMessage || messageLoadFailed || youthMp" class="section-pad bg-stone-100">
+      <div class="container-site grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
+        <div class="flex h-[420px] items-center justify-center overflow-hidden rounded-2xl bg-institutional-900 text-center text-white sm:h-[500px]">
+          <img
+            :src="youthMp?.imageUrl || '/images/youth-mp-emmanuel-apodi.jpg'"
+            :alt="youthMp.fullName ? `Portrait of ${youthMp.fullName}` : 'Youth Member of Parliament portrait'"
+            class="h-full w-full object-cover object-[center_20%]"
+            @error="($event.target).src='/images/youth-mp-emmanuel-apodi.jpg'"
+          />
+        </div>
+        <div>
+          <p class="eyebrow">A message from the Youth MP</p>
+          <h2 class="heading">{{ youthMp?.fullName || 'Youth Member of Parliament' }}</h2>
+          <p v-if="youthMp?.title" class="mt-2 text-sm font-bold uppercase tracking-wider text-gold-500">{{ youthMp.title }}</p>
+          <p v-if="youthMp?.welcomeMessage" class="mt-6 whitespace-pre-line text-lg leading-8 text-stone-600">{{ youthMp.welcomeMessage }}</p>
+          <p v-else class="mt-6 leading-8 text-stone-600">
+            {{ messageLoadFailed ? 'The welcome message is temporarily unavailable.' : 'The approved welcome message will be published here.' }}
+          </p>
+        </div>
       </div>
     </section>
 

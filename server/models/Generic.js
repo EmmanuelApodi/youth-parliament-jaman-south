@@ -6,7 +6,7 @@ function model(name, fields) {
 const baseImage = { imageUrl: String, cloudinaryPublicId: String }
 module.exports = {
   OrganizationSettings: model('OrganizationSettings', { key: { type: String, unique: true, required: true }, value: mongoose.Schema.Types.Mixed }),
-  YouthMP: model('YouthMP', { fullName: String, title: String, biography: String, vision: String, achievements: [String], socialLinks: mongoose.Schema.Types.Mixed, ...baseImage }),
+  YouthMP: model('YouthMP', { fullName: String, title: String, biography: String, welcomeMessage: { type: String, maxlength: 5000 }, vision: String, achievements: [String], socialLinks: mongoose.Schema.Types.Mixed, ...baseImage }),
   Executive: model('Executive', { fullName: { type: String, required: true }, position: String, department: String, biography: String, socialLinks: mongoose.Schema.Types.Mixed, displayOrder: { type: Number, default: 0 }, ...baseImage }),
   CommitteeMember: model('CommitteeMember', { fullName: { type: String, required: true }, position: String, committee: String, biography: String, contact: String, displayOrder: { type: Number, default: 0 }, ...baseImage }),
   Program: model('Program', { title: { type: String, required: true }, description: String, date: Date, time: String, venue: String, status: { type: String, enum: ['upcoming','past','archived'], default: 'upcoming' }, registrationLink: String, highlights: [String], gallery: [mongoose.Schema.Types.Mixed], ...baseImage }),

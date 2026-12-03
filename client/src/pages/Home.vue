@@ -29,7 +29,7 @@ onMounted(async () => {
       <div class="container-site flex min-h-[620px] items-center py-20">
         <div class="max-w-3xl">
           <p class="eyebrow text-gold-400">A voice for youth in Jaman South</p>
-          <h1 class="font-display text-5xl leading-[1.08] sm:text-6xl lg:text-7xl">Empowering Young Voices. Building Responsible Leaders.</h1>
+          <h1 class="font-display text-5xl leading-[1.08] text-white sm:text-6xl lg:text-7xl">Empowering Young Voices. Building Responsible Leaders.</h1>
           <p class="mt-6 max-w-2xl text-lg leading-8 text-white/85">Advancing youth leadership, advocacy, participation and community development across Jaman South Constituency.</p>
           <div class="mt-9 flex flex-wrap gap-4"><RouterLink to="/get-involved" class="btn-primary">Get Involved <ArrowRight :size="18"/></RouterLink><RouterLink to="/about" class="btn-outline">Learn About Us</RouterLink></div>
         </div>

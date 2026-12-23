@@ -6,7 +6,7 @@ import { ArrowRight, Users, Landmark, HeartHandshake, CalendarDays } from 'lucid
 
 const api = import.meta.env.VITE_API_URL || 'http://localhost:5000/api'
 const youthMp = ref({
-  fullName: 'EMMANUEL APODI',
+  fullName: 'Emmanuel Apodi',
   title: 'Youth Member of Parliament',
   welcomeMessage: ''
 })
@@ -62,13 +62,14 @@ onMounted(async () => {
           />
         </div>
         <div>
-          <p class="eyebrow">A message from the Youth MP</p>
+          <p class="eyebrow">{{ youthMp?.welcomeMessage ? 'A message from the Youth MP' : 'Meet the Youth MP' }}</p>
           <h2 class="heading">{{ youthMp?.fullName || 'Youth Member of Parliament' }}</h2>
           <p v-if="youthMp?.title" class="mt-2 text-sm font-bold uppercase tracking-wider text-gold-500">{{ youthMp.title }}</p>
           <p v-if="youthMp?.welcomeMessage" class="mt-6 whitespace-pre-line text-lg leading-8 text-stone-600">{{ youthMp.welcomeMessage }}</p>
           <p v-else class="mt-6 leading-8 text-stone-600">
-            {{ messageLoadFailed ? 'The welcome message is temporarily unavailable.' : 'The approved welcome message will be published here.' }}
+            Emmanuel Apodi is a distinguished alumnus of the University for Development Studies (UDS), Nyankpala Campus, where he graduated with top honors in Biotechnology and Molecular Biology. He is currently a Mastercard Foundation Scholar pursuing a Master of Arts in Computing in Education at the American University of Beirut, and serves as the Youth Member of Parliament for Jaman South Constituency, championing youth development, mentorship, and civic engagement.
           </p>
+          <RouterLink to="/leadership#youth-mp" class="btn-primary mt-6">Read Full Biography <ArrowRight :size="18"/></RouterLink>
         </div>
       </div>
     </section>

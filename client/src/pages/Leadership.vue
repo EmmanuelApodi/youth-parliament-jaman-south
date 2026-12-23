@@ -129,11 +129,11 @@ const operationTeam = [
         </div>
         <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           <article v-for="member in operationTeam" :key="member.id" class="card overflow-hidden">
-            <div class="h-72 overflow-hidden bg-stone-100">
+            <div class="flex aspect-[4/5] items-center justify-center overflow-hidden border-b border-stone-200 bg-stone-100">
               <img
                 :src="member.imageUrl"
                 :alt="`Portrait of ${member.name}`"
-                class="h-full w-full object-cover object-[center_18%]"
+                class="max-h-full max-w-full object-contain"
                 loading="lazy"
               />
             </div>

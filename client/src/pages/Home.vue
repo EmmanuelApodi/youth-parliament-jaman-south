@@ -63,10 +63,11 @@ onMounted(async () => {
         </div>
         <div>
           <p class="eyebrow">{{ youthMp?.welcomeMessage ? 'A message from the Youth MP' : 'Meet the Youth MP' }}</p>
-          <h2 class="heading">{{ youthMp?.fullName || 'Youth Member of Parliament' }}</h2>
-          <p v-if="youthMp?.title" class="mt-2 text-sm font-bold uppercase tracking-wider text-gold-500">{{ youthMp.title }}</p>
-          <p v-if="youthMp?.welcomeMessage" class="mt-6 whitespace-pre-line text-lg leading-8 text-stone-600">{{ youthMp.welcomeMessage }}</p>
-          <p v-else class="mt-6 leading-8 text-stone-600">
+          <h2 class="font-display text-3xl font-bold leading-tight text-institutional-900 sm:text-4xl lg:text-5xl">{{ youthMp?.fullName || 'Youth Member of Parliament' }}</h2>
+          <p v-if="youthMp?.title" class="mt-2 font-sans text-sm font-semibold uppercase tracking-[0.16em] text-gold-500">{{ youthMp.title }}</p>
+          <div class="mt-4 h-1 w-16 rounded-full bg-gold-500"></div>
+          <p v-if="youthMp?.welcomeMessage" class="mt-6 whitespace-pre-line font-sans text-base leading-8 text-stone-600 sm:text-lg sm:text-justify">{{ youthMp.welcomeMessage }}</p>
+          <p v-else class="mt-6 font-sans text-[15px] leading-7 text-stone-600 sm:text-base sm:leading-8 sm:text-justify">
             Emmanuel Apodi is a distinguished alumnus of the University for Development Studies (UDS), Nyankpala Campus, where he graduated with top honors in Biotechnology and Molecular Biology. He is currently a Mastercard Foundation Scholar pursuing a Master of Arts in Computing in Education at the American University of Beirut, and serves as the Youth Member of Parliament for Jaman South Constituency, championing youth development, mentorship, and civic engagement.
           </p>
           <RouterLink to="/leadership#youth-mp" class="btn-primary mt-6">Read Full Biography <ArrowRight :size="18"/></RouterLink>

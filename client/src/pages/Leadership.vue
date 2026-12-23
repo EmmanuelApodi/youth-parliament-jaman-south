@@ -98,25 +98,24 @@ const operationTeam = [
     </section>
 
     <section id="youth-mp" class="section-pad bg-stone-100">
-      <div class="container-site grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
-        <div class="flex h-[420px] items-center justify-center overflow-hidden rounded-2xl bg-institutional-900 shadow-xl sm:h-[500px]">
+      <div class="container-site grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-start lg:gap-12">
+        <div class="flex h-[420px] items-center justify-center overflow-hidden rounded-2xl bg-institutional-900 shadow-xl sm:h-[500px] lg:sticky lg:top-28">
           <img
             :src="youthMp.imageUrl"
             :alt="`Portrait of ${youthMp.fullName}`"
             class="h-full w-full object-cover object-[center_20%]"
           />
         </div>
-        <div>
+        <div class="min-w-0">
           <p class="eyebrow">Youth Member of Parliament</p>
-          <h2 class="heading">{{ youthMp.fullName }}</h2>
-          <p class="mt-2 text-sm font-bold uppercase tracking-wider text-gold-500">{{ youthMp.constituency }}</p>
-          <p
-            v-for="(paragraph, idx) in youthMp.bio"
-            :key="idx"
-            :class="idx === 0 ? 'mt-6 leading-7 text-stone-600' : 'mt-4 leading-7 text-stone-600'"
-          >
-            {{ paragraph }}
-          </p>
+          <h2 class="font-display text-3xl font-bold leading-tight text-institutional-900 sm:text-4xl lg:text-5xl">{{ youthMp.fullName }}</h2>
+          <p class="mt-2 font-sans text-sm font-semibold uppercase tracking-[0.16em] text-gold-500">{{ youthMp.constituency }}</p>
+          <div class="mt-4 h-1 w-16 rounded-full bg-gold-500"></div>
+          <div class="mt-6 space-y-4 font-sans text-[15px] leading-7 text-stone-600 sm:text-base sm:leading-8 sm:text-justify">
+            <p v-for="(paragraph, idx) in youthMp.bio" :key="idx">
+              {{ paragraph }}
+            </p>
+          </div>
         </div>
       </div>
     </section>
@@ -125,7 +124,7 @@ const operationTeam = [
       <div class="container-site">
         <div>
           <p class="eyebrow">Executive Committee</p>
-          <h2 class="heading">Operation Team</h2>
+          <h2 class="font-display text-3xl font-bold leading-tight text-institutional-900 sm:text-4xl lg:text-5xl">Operation Team</h2>
         </div>
         <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           <article v-for="member in operationTeam" :key="member.id" class="card overflow-hidden">
@@ -137,9 +136,9 @@ const operationTeam = [
                 loading="lazy"
               />
             </div>
-            <div class="p-6">
-              <p class="eyebrow">{{ member.position }}</p>
-              <h3 class="mt-2 font-display text-2xl text-institutional-900">{{ member.name }}</h3>
+            <div class="p-5 text-center">
+              <h3 class="font-sans text-lg font-bold leading-snug tracking-tight text-institutional-900">{{ member.name }}</h3>
+              <p class="mt-1.5 font-sans text-xs font-semibold uppercase leading-5 tracking-[0.12em] text-gold-500">{{ member.position }}</p>
             </div>
           </article>
         </div>

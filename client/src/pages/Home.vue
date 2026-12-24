@@ -36,25 +36,6 @@ onMounted(async () => {
       </div>
     </section>
 
-    <section class="section-pad">
-      <div class="container-site grid items-center gap-12 lg:grid-cols-2">
-        <div class="flex h-[480px] items-center justify-center overflow-hidden rounded-2xl bg-stone-100">
-          <img
-            src="/images/events/football-tournament-flyer.jpg"
-            alt="Youth MPs Football Tournament flyer"
-            class="h-full w-full object-cover"
-            @error="($event.target).style.display='none'"
-          />
-        </div>
-        <div>
-          <p class="eyebrow text-gold-400">Past Event</p>
-          <h2 class="font-display text-3xl font-bold leading-tight text-institutional-900 sm:text-4xl">Youth MPs Football Tournament</h2>
-          <p class="mt-6 leading-8 text-stone-600">A community football tournament organized to bring young people together through sport, fellowship and civic engagement across Jaman South Constituency.</p>
-          <RouterLink to="/gallery" class="btn-primary mt-8">View Tournament Highlights <ArrowRight :size="18"/></RouterLink>
-        </div>
-      </div>
-    </section>
-
     <section class="border-b border-stone-200 bg-white">
       <div class="container-site grid divide-y divide-stone-200 md:grid-cols-3 md:divide-x md:divide-y-0">
         <div class="flex gap-4 py-7 md:px-6 md:first:pl-0"><Users class="shrink-0 text-gold-500"/><div><p class="font-bold text-institutional-900">Youth Leadership</p><p class="mt-1 text-sm text-stone-600">Developing credible and accountable young leaders.</p></div></div>

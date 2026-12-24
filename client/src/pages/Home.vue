@@ -24,30 +24,11 @@ onMounted(async () => {
 
 <template>
   <SiteLayout>
-    <section class="relative isolate min-h-[620px] overflow-hidden bg-institutional-900 text-white">
-      <div class="absolute inset-0 -z-10 bg-[linear-gradient(115deg,rgba(18,53,36,.98)_0%,rgba(18,53,36,.88)_55%,rgba(18,53,36,.55)_100%),url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1800&q=85')] bg-cover bg-center"></div>
-      <div class="container-site flex min-h-[620px] items-center py-20">
-        <div class="max-w-3xl">
-          <p class="eyebrow text-gold-400">A voice for youth in Jaman South</p>
-          <h1 class="font-display text-5xl leading-[1.08] text-white sm:text-6xl lg:text-7xl">Empowering Young Voices. Building Responsible Leaders.</h1>
-          <p class="mt-6 max-w-2xl text-lg leading-8 text-white/85">Advancing youth leadership, advocacy, participation and community development across Jaman South Constituency.</p>
-          <div class="mt-9 flex flex-wrap gap-4"><RouterLink to="/get-involved" class="btn-primary">Get Involved <ArrowRight :size="18"/></RouterLink><RouterLink to="/about" class="btn-outline">Learn About Us</RouterLink></div>
-        </div>
-      </div>
-    </section>
-
     <section class="border-b border-stone-200 bg-white">
       <div class="container-site grid divide-y divide-stone-200 md:grid-cols-3 md:divide-x md:divide-y-0">
         <div class="flex gap-4 py-7 md:px-6 md:first:pl-0"><Users class="shrink-0 text-gold-500"/><div><p class="font-bold text-institutional-900">Youth Leadership</p><p class="mt-1 text-sm text-stone-600">Developing credible and accountable young leaders.</p></div></div>
         <div class="flex gap-4 py-7 md:px-6"><Landmark class="shrink-0 text-gold-500"/><div><p class="font-bold text-institutional-900">Youth Advocacy</p><p class="mt-1 text-sm text-stone-600">Representing youth priorities in community decisions.</p></div></div>
         <div class="flex gap-4 py-7 md:px-6"><HeartHandshake class="shrink-0 text-gold-500"/><div><p class="font-bold text-institutional-900">Community Impact</p><p class="mt-1 text-sm text-stone-600">Working together for inclusive local development.</p></div></div>
-      </div>
-    </section>
-
-    <section class="section-pad">
-      <div class="container-site grid items-center gap-12 lg:grid-cols-2">
-        <div><p class="eyebrow">Who we are</p><h2 class="heading">A platform for participation, purpose and progress.</h2><p class="mt-6 leading-8 text-stone-600">Youth Parliament – Jaman South Constituency is designed to amplify the voices of young people, nurture leadership, and encourage meaningful civic participation across our communities.</p><p class="mt-4 leading-8 text-stone-600">We connect youth with opportunities, institutions and partners that support education, enterprise, advocacy and community development.</p><RouterLink to="/about" class="btn-primary mt-8">Discover Our Story <ArrowRight :size="18"/></RouterLink></div>
-        <div class="relative"><img class="h-[480px] w-full rounded-2xl object-cover shadow-xl" src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=85" alt="Youth leaders collaborating"/><div class="absolute -bottom-6 -left-4 max-w-[230px] rounded-xl bg-gold-500 p-5 text-institutional-900 shadow-xl sm:left-[-24px]"><p class="font-display text-3xl">Together</p><p class="mt-1 text-sm font-semibold">We shape a stronger constituency.</p></div></div>
       </div>
     </section>
 

@@ -24,14 +24,6 @@ onMounted(async () => {
 
 <template>
   <SiteLayout>
-    <section class="border-b border-stone-200 bg-white">
-      <div class="container-site grid divide-y divide-stone-200 md:grid-cols-3 md:divide-x md:divide-y-0">
-        <div class="flex gap-4 py-7 md:px-6 md:first:pl-0"><Users class="shrink-0 text-gold-500"/><div><p class="font-bold text-institutional-900">Youth Leadership</p><p class="mt-1 text-sm text-stone-600">Developing credible and accountable young leaders.</p></div></div>
-        <div class="flex gap-4 py-7 md:px-6"><Landmark class="shrink-0 text-gold-500"/><div><p class="font-bold text-institutional-900">Youth Advocacy</p><p class="mt-1 text-sm text-stone-600">Representing youth priorities in community decisions.</p></div></div>
-        <div class="flex gap-4 py-7 md:px-6"><HeartHandshake class="shrink-0 text-gold-500"/><div><p class="font-bold text-institutional-900">Community Impact</p><p class="mt-1 text-sm text-stone-600">Working together for inclusive local development.</p></div></div>
-      </div>
-    </section>
-
     <section v-if="youthMp?.welcomeMessage || messageLoadFailed || youthMp" class="section-pad bg-stone-100">
       <div class="container-site grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
         <div class="flex h-[420px] items-center justify-center overflow-hidden rounded-2xl bg-institutional-900 text-center text-white sm:h-[500px]">
@@ -53,6 +45,14 @@ onMounted(async () => {
           </p>
           <RouterLink to="/leadership#youth-mp" class="btn-primary mt-6">Read Full Biography <ArrowRight :size="18"/></RouterLink>
         </div>
+      </div>
+    </section>
+
+    <section class="border-b border-stone-200 bg-white">
+      <div class="container-site grid divide-y divide-stone-200 md:grid-cols-3 md:divide-x md:divide-y-0">
+        <div class="flex gap-4 py-7 md:px-6 md:first:pl-0"><Users class="shrink-0 text-gold-500"/><div><p class="font-bold text-institutional-900">Youth Leadership</p><p class="mt-1 text-sm text-stone-600">Developing credible and accountable young leaders.</p></div></div>
+        <div class="flex gap-4 py-7 md:px-6"><Landmark class="shrink-0 text-gold-500"/><div><p class="font-bold text-institutional-900">Youth Advocacy</p><p class="mt-1 text-sm text-stone-600">Representing youth priorities in community decisions.</p></div></div>
+        <div class="flex gap-4 py-7 md:px-6"><HeartHandshake class="shrink-0 text-gold-500"/><div><p class="font-bold text-institutional-900">Community Impact</p><p class="mt-1 text-sm text-stone-600">Working together for inclusive local development.</p></div></div>
       </div>
     </section>
   </SiteLayout>

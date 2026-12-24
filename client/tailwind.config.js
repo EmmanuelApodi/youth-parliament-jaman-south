@@ -10,7 +10,7 @@ export default {
           700: '#3e2f8f',
           600: '#4e3fbf'
         },
-        gold: { 500: '#e3b84f', 400: '#e8c97c' },
+        gold: { 500: '#b8860b', 400: '#c5921d' },
         charcoal: '#1a162e'
       },
       fontFamily: {

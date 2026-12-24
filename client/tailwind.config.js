@@ -5,13 +5,13 @@ export default {
     extend: {
       colors: {
         institutional: {
-          900: '#123524',
-          800: '#17472e',
-          700: '#1f5b3a',
-          600: '#286b48'
+          900: '#1e1a3f',
+          800: '#2e255f',
+          700: '#3e2f8f',
+          600: '#4e3fbf'
         },
-        gold: { 500: '#d4a72c', 400: '#e3bd55' },
-        charcoal: '#1f2933'
+        gold: { 500: '#e3b84f', 400: '#e8c97c' },
+        charcoal: '#1a162e'
       },
       fontFamily: {
         sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],

@@ -2,7 +2,7 @@
 import { onMounted, ref } from 'vue'
 import axios from 'axios'
 import SiteLayout from '../layouts/SiteLayout.vue'
-import { ArrowRight, Users, Landmark, HeartHandshake, CalendarDays } from 'lucide-vue-next'
+import { ArrowRight, Users, Landmark, HeartHandshake } from 'lucide-vue-next'
 
 const api = import.meta.env.VITE_API_URL || 'http://localhost:5000/api'
 const youthMp = ref({
@@ -54,21 +54,6 @@ onMounted(async () => {
           <RouterLink to="/leadership#youth-mp" class="btn-primary mt-6">Read Full Biography <ArrowRight :size="18"/></RouterLink>
         </div>
       </div>
-    </section>
-
-    <section class="section-pad bg-institutional-900 text-white">
-      <div class="container-site">
-        <div class="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between"><div><p class="eyebrow text-gold-400">Take part</p><h2 class="font-display text-4xl">Upcoming activities</h2></div><RouterLink to="/programs" class="text-sm font-bold text-gold-400">View all programs →</RouterLink></div>
-        <div class="mt-10 grid gap-6 md:grid-cols-3">
-          <article v-for="(item,i) in [{title:'Youth Dialogue Session',date:'Date to be confirmed',kind:'Advocacy'},{title:'Community Leadership Workshop',date:'Date to be confirmed',kind:'Capacity Building'},{title:'Constituency Outreach',date:'Date to be confirmed',kind:'Community'}]" :key="item.title" class="rounded-xl border border-white/10 bg-white/5 p-6">
-            <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-gold-400"><CalendarDays :size="16"/> {{ item.kind }}</div><h3 class="mt-5 font-display text-2xl">{{ item.title }}</h3><p class="mt-3 text-sm text-white/65">{{ item.date }}</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-pad">
-      <div class="container-site text-center"><p class="eyebrow">Be part of the movement</p><h2 class="heading mx-auto max-w-3xl">Your ideas, leadership and participation can help shape Jaman South.</h2><div class="mt-8 flex justify-center gap-4"><RouterLink to="/get-involved" class="btn-primary">Join the Work</RouterLink><RouterLink to="/contact" class="rounded-md border border-institutional-900 px-5 py-3 text-sm font-bold text-institutional-900">Contact Us</RouterLink></div></div>
     </section>
   </SiteLayout>
 </template>

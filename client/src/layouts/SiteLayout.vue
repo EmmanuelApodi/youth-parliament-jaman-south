@@ -45,7 +45,7 @@ const links = [
         </div>
         <div><p class="font-bold text-white">Explore</p><div class="mt-4 flex flex-col gap-3 text-sm"><RouterLink to="/about">About Us</RouterLink><RouterLink to="/leadership">Leadership</RouterLink><RouterLink to="/programs">Programs</RouterLink></div></div>
         <div><p class="font-bold text-white">Get Involved</p><div class="mt-4 flex flex-col gap-3 text-sm"><RouterLink to="/get-involved">Volunteer</RouterLink><RouterLink to="/partnerships">Partner with us</RouterLink><RouterLink to="/contact">Contact us</RouterLink></div></div>
-        <div><p class="font-bold text-white">Connect</p><div class="mt-4 flex gap-3"><Facebook/><Instagram/><Youtube/><Linkedin/></div><p class="mt-5 text-sm">Official email: <span class="text-gold-400">apodiemmanuel335@gmail.com</span></p><p class="mt-1 text-sm">Telephone: <span class="text-gold-400">0203856116 / 0242209169</span></p></div>
+        <div><p class="font-bold text-white">Connect</p><div class="mt-4 flex gap-3"><Facebook/><Instagram/><Youtube/><Linkedin/></div><p class="mt-5 text-sm">Official email: <span class="text-gold-400">apodiemmanuel335@gmail.com / obengaugustine89@gmail.com</span></p><p class="mt-1 text-sm">Telephone: <span class="text-gold-400">0203856116 / 0242209169</span></p></div>
       </div>
       <div class="border-t border-white/10"><div class="container-site flex flex-col gap-2 py-5 text-xs sm:flex-row sm:justify-between"><p>© {{ new Date().getFullYear() }} Youth Parliament, Jaman South Constituency.</p><p>Serving young people with integrity.</p></div></div>
     </footer>

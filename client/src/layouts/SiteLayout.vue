@@ -15,7 +15,7 @@ const links = [
     <header class="sticky top-0 z-50 border-b border-white/10 bg-institutional-900 text-white shadow-lg">
       <nav class="container-site flex h-20 items-center justify-between" aria-label="Primary navigation">
         <RouterLink to="/" class="flex items-center gap-3" aria-label="Youth Parliament home">
-          <div class="grid h-12 w-12 place-items-center rounded-full border-2 border-gold-500 bg-white text-lg font-black text-institutional-900">YP</div>
+          <img src="/logo.jpg" alt="Youth Parliament logo" class="h-12 w-12 rounded-full object-cover" />
           <div class="leading-tight">
             <span class="block font-display text-sm sm:text-base">Youth Parliament</span>
             <span class="text-[10px] font-bold uppercase tracking-[0.16em] text-gold-400">Jaman South Constituency</span>

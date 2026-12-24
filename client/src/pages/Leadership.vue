@@ -117,7 +117,7 @@ const operationTeam = [
           <h2 class="font-display text-3xl font-bold leading-tight text-institutional-900 sm:text-4xl lg:text-5xl">{{ youthMp.fullName }}</h2>
           <p class="mt-2 font-sans text-sm font-semibold uppercase tracking-[0.16em] text-gold-500">{{ youthMp.constituency }}</p>
           <div class="mt-4 h-1 w-16 rounded-full bg-gold-500"></div>
-          <div class="mt-6 space-y-4 font-sans text-[15px] leading-7 text-stone-600 sm:text-base sm:leading-8 sm:text-justify">
+          <div class="mt-6 space-y-4 font-sans text-[15px] leading-7 text-stone-600 sm:text-base sm:leading-8 sm:text-center">
             <p v-for="(paragraph, idx) in youthMp.bio" :key="idx">
               {{ paragraph }}
             </p>

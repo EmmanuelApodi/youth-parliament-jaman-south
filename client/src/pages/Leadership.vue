@@ -77,6 +77,12 @@ const operationTeam = [
     imageUrl: '/images/executives/executive-01.jpg'
   },
   {
+    id: 'executive-12',
+    name: 'Rahma',
+    position: 'Chair, Publicity Committee',
+    imageUrl: '/images/executives/executive-12.jpg'
+  },
+  {
     id: 'executive-02',
     name: 'Akayeti Ayine Barnabas',
     position: 'Member, Publicity Committee',

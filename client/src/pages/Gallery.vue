@@ -42,13 +42,14 @@
           Highlights from the Youth MPs Football Tournament
         </h2>
         <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          <div
-            v-for="n in 6"
-            :key="n"
-            class="flex h-72 items-center justify-center rounded-xl bg-stone-200 text-stone-400"
-          >
-            <span class="text-sm font-semibold">Photo {{ n }} coming soon</span>
-          </div>
+          <img 
+            v-for="n in 8" 
+            :key="n" 
+            :src="`/images/gallery/football-tournament-${n}.jpg`" 
+            :alt="`Youth MPs Football Tournament photo ${n}`"
+            class="h-72 w-full rounded-xl object-cover shadow-md hover:shadow-xl transition-shadow cursor-pointer"
+            loading="lazy"
+          />
         </div>
       </div>
     </section>

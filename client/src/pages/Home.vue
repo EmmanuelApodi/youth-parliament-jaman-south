@@ -2,7 +2,7 @@
 import { onMounted, ref } from 'vue'
 import axios from 'axios'
 import SiteLayout from '../layouts/SiteLayout.vue'
-import { ArrowRight, Users, Landmark, HeartHandshake } from 'lucide-vue-next'
+import { Users, Landmark, HeartHandshake } from 'lucide-vue-next'
 
 const api = import.meta.env.VITE_API_URL || 'http://localhost:5000/api'
 const youthMp = ref({
@@ -25,28 +25,6 @@ onMounted(async () => {
 
 <template>
   <SiteLayout>
-
-    <!-- Hero -->
-    <section class="relative isolate min-h-[620px] overflow-hidden bg-institutional-900 text-white">
-      <div class="absolute inset-0 -z-10 bg-[linear-gradient(115deg,rgba(30,26,63,.98)_0%,rgba(30,26,63,.88)_55%,rgba(30,26,63,.55)_100%),url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1800&q=85')] bg-cover bg-center"></div>
-      <div class="container-site flex min-h-[620px] items-center py-20">
-        <div class="max-w-3xl">
-          <p class="eyebrow text-gold-400">A voice for youth in Jaman South</p>
-          <h1 class="font-display text-5xl leading-[1.08] text-white sm:text-6xl lg:text-7xl">
-            Empowering Young Voices. Building Responsible Leaders.
-          </h1>
-          <p class="mt-6 max-w-2xl text-lg leading-8 text-white/85">
-            Advancing youth leadership, advocacy, participation and community development
-            across Jaman South Constituency.
-          </p>
-          <div class="mt-9 flex flex-wrap gap-4">
-            <RouterLink to="/get-involved" class="btn-primary">Get Involved <ArrowRight :size="18" /></RouterLink>
-            <RouterLink to="/about" class="btn-outline">Learn About Us</RouterLink>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- Three pillars -->
     <section class="border-b border-stone-200 bg-white">
       <div class="container-site grid divide-y divide-stone-200 md:grid-cols-3 md:divide-x md:divide-y-0">
@@ -105,7 +83,7 @@ onMounted(async () => {
             for Jaman South Constituency, championing youth development, mentorship and civic engagement.
           </p>
           <RouterLink to="/leadership#youth-mp" class="btn-primary mt-6">
-            Read Full Biography <ArrowRight :size="18" />
+            Read Full Biography
           </RouterLink>
         </div>
       </div>

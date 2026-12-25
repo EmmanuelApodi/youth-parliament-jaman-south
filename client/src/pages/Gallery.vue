@@ -14,11 +14,11 @@
     <!-- Football Tournament feature -->
     <section class="section-pad bg-stone-100">
       <div class="container-site grid items-center gap-12 lg:grid-cols-2">
-        <div class="flex h-[420px] items-center justify-center overflow-hidden rounded-2xl bg-stone-900">
+        <div class="flex items-center justify-center rounded-2xl bg-white p-4">
           <img 
             src="/images/events/football-tournament-flyer.jpg"
             alt="Youth MPs Football Tournament flyer"
-            class="h-full w-full object-contain"
+            class="max-h-[500px] w-full rounded-lg object-contain shadow-lg"
           />
         </div>
         <div>

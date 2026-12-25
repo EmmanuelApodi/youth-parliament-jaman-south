@@ -2,7 +2,7 @@
 import { onMounted, ref } from 'vue'
 import axios from 'axios'
 import SiteLayout from '../layouts/SiteLayout.vue'
-import { ArrowRight, Users, Landmark, HeartHandshake, CalendarDays } from 'lucide-vue-next'
+import { ArrowRight, Users, Landmark, HeartHandshake } from 'lucide-vue-next'
 
 const api = import.meta.env.VITE_API_URL || 'http://localhost:5000/api'
 const youthMp = ref({
@@ -74,37 +74,6 @@ onMounted(async () => {
       </div>
     </section>
 
-    <!-- Who we are -->
-    <section class="section-pad">
-      <div class="container-site grid items-center gap-12 lg:grid-cols-2">
-        <div>
-          <p class="eyebrow">Who we are</p>
-          <h2 class="heading">A platform for participation, purpose and progress.</h2>
-          <p class="mt-6 leading-8 text-stone-600">
-            Youth Parliament – Jaman South Constituency is designed to amplify the voices of young
-            people, nurture leadership, and encourage meaningful civic participation across our communities.
-          </p>
-          <p class="mt-4 leading-8 text-stone-600">
-            We connect youth with opportunities, institutions and partners that support education,
-            enterprise, advocacy and community development.
-          </p>
-          <RouterLink to="/about" class="btn-primary mt-8">Discover Our Story <ArrowRight :size="18" /></RouterLink>
-        </div>
-        <div class="relative">
-          <div class="flex h-[480px] items-center justify-center rounded-2xl bg-institutional-900 text-white shadow-xl">
-            <div class="text-center px-10">
-              <p class="font-display text-3xl leading-tight">Youth Parliament</p>
-              <p class="mt-2 text-sm font-semibold uppercase tracking-widest text-gold-400">Jaman South Constituency</p>
-            </div>
-          </div>
-          <div class="absolute -bottom-6 -left-4 max-w-[230px] rounded-xl bg-gold-500 p-5 text-institutional-900 shadow-xl sm:left-[-24px]">
-            <p class="font-display text-3xl">Together</p>
-            <p class="mt-1 text-sm font-semibold">We shape a stronger constituency.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- Youth MP welcome -->
     <section class="section-pad bg-stone-100">
       <div class="container-site grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
@@ -137,52 +106,6 @@ onMounted(async () => {
           </p>
           <RouterLink to="/leadership#youth-mp" class="btn-primary mt-6">
             Read Full Biography <ArrowRight :size="18" />
-          </RouterLink>
-        </div>
-      </div>
-    </section>
-
-    <!-- Upcoming activities -->
-    <section class="section-pad bg-institutional-900 text-white">
-      <div class="container-site">
-        <div class="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
-          <div>
-            <p class="eyebrow text-gold-400">Take part</p>
-            <h2 class="font-display text-4xl">Upcoming activities</h2>
-          </div>
-          <RouterLink to="/programs" class="text-sm font-bold text-gold-400">View all programs →</RouterLink>
-        </div>
-        <div class="mt-10 grid gap-6 md:grid-cols-3">
-          <article
-            v-for="item in [
-              { title: 'Youth Dialogue Session', date: 'Date to be confirmed', kind: 'Advocacy' },
-              { title: 'Community Leadership Workshop', date: 'Date to be confirmed', kind: 'Capacity Building' },
-              { title: 'Constituency Outreach', date: 'Date to be confirmed', kind: 'Community' }
-            ]"
-            :key="item.title"
-            class="rounded-xl border border-white/10 bg-white/5 p-6"
-          >
-            <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-gold-400">
-              <CalendarDays :size="16" /> {{ item.kind }}
-            </div>
-            <h3 class="mt-5 font-display text-2xl">{{ item.title }}</h3>
-            <p class="mt-3 text-sm text-white/65">{{ item.date }}</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA -->
-    <section class="section-pad">
-      <div class="container-site text-center">
-        <p class="eyebrow">Be part of the movement</p>
-        <h2 class="heading mx-auto max-w-3xl">
-          Your ideas, leadership and participation can help shape Jaman South.
-        </h2>
-        <div class="mt-8 flex justify-center gap-4 flex-wrap">
-          <RouterLink to="/get-involved" class="btn-primary">Join the Work</RouterLink>
-          <RouterLink to="/contact" class="rounded-md border border-institutional-900 px-5 py-3 text-sm font-bold text-institutional-900">
-            Contact Us
           </RouterLink>
         </div>
       </div>

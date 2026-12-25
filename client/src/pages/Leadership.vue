@@ -78,7 +78,7 @@ const operationTeam = [
   },
   {
     id: 'executive-12',
-    name: 'Rahma',
+    name: 'Rahma Hussein',
     position: 'Chair, Publicity Committee',
     imageUrl: '/images/executives/executive-12.jpg'
   },

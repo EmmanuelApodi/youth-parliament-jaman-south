@@ -43,7 +43,7 @@
         </h2>
         <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           <img 
-            v-for="n in 8" 
+            v-for="n in 9" 
             :key="n" 
             :src="`/images/gallery/football-tournament-${n}.jpg`" 
             :alt="`Youth MPs Football Tournament photo ${n}`"

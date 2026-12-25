@@ -14,15 +14,12 @@
     <!-- Football Tournament feature -->
     <section class="section-pad bg-stone-100">
       <div class="container-site grid items-center gap-12 lg:grid-cols-2">
-        <div class="flex h-[420px] items-center justify-center rounded-2xl bg-institutional-900 text-white">
-          <!-- Swap this placeholder div for the real flyer once added:
-               <img src="/images/events/football-tournament-flyer.jpg"
-                    alt="Youth MPs Football Tournament flyer"
-                    class="h-full w-full rounded-2xl object-cover" /> -->
-          <div class="text-center px-8">
-            <p class="font-display text-2xl">Football Tournament Flyer</p>
-            <p class="mt-2 text-sm text-white/60">Coming soon</p>
-          </div>
+        <div class="flex h-[420px] items-center justify-center overflow-hidden rounded-2xl bg-institutional-900">
+          <img 
+            src="/images/events/football-tournament-flyer.jpg"
+            alt="Youth MPs Football Tournament flyer"
+            class="h-full w-full object-cover"
+          />
         </div>
         <div>
           <p class="eyebrow text-gold-400">Past Event</p>

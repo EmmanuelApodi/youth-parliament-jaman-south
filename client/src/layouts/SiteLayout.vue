@@ -5,7 +5,7 @@ import { Menu, X, Facebook, Instagram, Linkedin, Youtube } from 'lucide-vue-next
 const open = ref(false)
 const links = [
   ['Home', '/'], ['About', '/about'], ['Leadership', '/leadership'],
-  ['Programs', '/programs'], ['News', '/news'], ['Partnerships', '/partnerships'],
+  ['Programs', '/programs'], ['Partnerships', '/partnerships'],
   ['Gallery', '/gallery'], ['Contact', '/contact']
 ]
 </script>

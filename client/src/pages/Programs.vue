@@ -1,5 +1,37 @@
 <script setup>import SiteLayout from '../layouts/SiteLayout.vue'</script>
-<template><SiteLayout>
-  <section class="bg-institutional-900 py-20 text-white"><div class="container-site"><p class="eyebrow text-gold-400">Programs & Activities</p><h1 class="font-display text-5xl">Engaging, learning and serving.</h1></div></section>
-  <section class="section-pad"><div class="container-site"><div class="grid gap-6 md:grid-cols-3"><article v-for="n in 3" :key="n" class="card overflow-hidden"><div class="h-52 bg-[url('https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=80')] bg-cover"></div><div class="p-6"><p class="text-xs font-bold uppercase text-gold-500">Upcoming Program</p><h2 class="mt-2 font-display text-2xl text-institutional-900">Program Name</h2><p class="mt-3 text-sm leading-6 text-stone-600">Program details and registration information will appear here.</p></div></article></div></div></section>
-</SiteLayout></template>
+<template>
+  <SiteLayout>
+    <section class="bg-institutional-900 py-20 text-white">
+      <div class="container-site">
+        <p class="eyebrow text-gold-400">Programs & Activities</p>
+        <h1 class="font-display text-5xl">Engaging, learning and serving.</h1>
+        <p class="mt-4 max-w-2xl text-lg text-white/75">
+          Discover our initiatives that empower young leaders through sports, community service, and civic engagement.
+        </p>
+      </div>
+    </section>
+
+    <!-- Football Tournament Section -->
+    <section class="section-pad bg-stone-50">
+      <div class="container-site grid items-center gap-12 lg:grid-cols-2">
+        <div class="flex items-center justify-center rounded-2xl bg-white p-4">
+          <img 
+            src="/images/events/football-tournament-flyer.jpg"
+            alt="Youth MPs Football Tournament flyer"
+            class="max-h-[500px] w-full rounded-lg object-contain shadow-lg"
+          />
+        </div>
+        <div>
+          <p class="eyebrow text-gold-400">Featured Program</p>
+          <h2 class="font-display text-3xl font-bold leading-tight text-institutional-900 sm:text-4xl">
+            Youth MPs Football Tournament
+          </h2>
+          <div class="mt-6 leading-8 text-stone-600">
+            <!-- Your tournament information will go here -->
+            <p>Tournament information coming soon...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </SiteLayout>
+</template>

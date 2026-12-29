@@ -10,6 +10,7 @@
     <!-- Football Tournament Section -->
     <section class="section-pad bg-stone-50">
       <div class="container-site">
+        <!-- Image and initial content side by side -->
         <div class="grid gap-12 lg:grid-cols-2">
           <!-- Image -->
           <div class="flex items-start justify-center rounded-2xl bg-white p-4">
@@ -20,7 +21,7 @@
             />
           </div>
           
-          <!-- Title and content that aligns with image top -->
+          <!-- Title and opening content -->
           <div class="flex flex-col">
             <div>
               <p class="eyebrow text-gold-400">Featured Program</p>
@@ -37,26 +38,25 @@
                 <p>
                   Initiated by Hon. Emmanuel Apodi, the two-day tournament brought together football teams and community members to promote grassroots talent, youth empowerment, peace, unity, and sportsmanship.
                 </p>
-                <p>
-                  The event was graced by Ogyeamansa Nana Kwaku Ferka I (Sebreni Hene) as Guest of Honour, alongside representatives of the Member of Parliament for Jaman South and the Chairman of the Constituency Football Committee, Akwasi Benkai Junior.
-                </p>
-                <p>
-                  The tournament provided an exciting platform for young people to showcase their football abilities while strengthening relationships among communities across the constituency.
-                </p>
-                <p>
-                  The Office of the Youth MP Elect expresses sincere appreciation to the traditional authorities, dignitaries, participating teams, organisers, volunteers, and supporters for their invaluable contributions towards the success of the event.
-                </p>
-                <p class="font-medium text-institutional-900">
-                  Together, we continue to harness the potential of our youth through sports, unity, and community development.
-                </p>
               </div>
             </div>
           </div>
         </div>
         
-        <!-- Additional content section below the grid if information overflows -->
-        <div class="mt-8 max-w-4xl">
-          <!-- More tournament details can go here if needed -->
+        <!-- Remaining content spans full width below -->
+        <div class="mt-10 max-w-5xl mx-auto space-y-4 leading-8 text-stone-600">
+          <p>
+            The event was graced by Ogyeamansa Nana Kwaku Ferka I (Sebreni Hene) as Guest of Honour, alongside representatives of the Member of Parliament for Jaman South and the Chairman of the Constituency Football Committee, Akwasi Benkai Junior.
+          </p>
+          <p>
+            The tournament provided an exciting platform for young people to showcase their football abilities while strengthening relationships among communities across the constituency.
+          </p>
+          <p>
+            The Office of the Youth MP Elect expresses sincere appreciation to the traditional authorities, dignitaries, participating teams, organisers, volunteers, and supporters for their invaluable contributions towards the success of the event.
+          </p>
+          <p class="font-medium text-institutional-900">
+            Together, we continue to harness the potential of our youth through sports, unity, and community development.
+          </p>
         </div>
       </div>
     </section>

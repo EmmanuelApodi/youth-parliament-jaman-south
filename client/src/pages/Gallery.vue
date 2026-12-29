@@ -15,9 +15,9 @@
     <section class="section-pad bg-stone-100">
       <div class="container-site">
         <!-- Image and initial content side by side -->
-        <div class="grid gap-12 lg:grid-cols-2">
+        <div class="grid gap-12 lg:grid-cols-2 lg:items-center">
           <!-- Image -->
-          <div class="flex items-start justify-center rounded-2xl bg-white p-4">
+          <div class="flex items-center justify-center rounded-2xl bg-white p-4">
             <img 
               src="/images/events/football-tournament-flyer.jpg"
               alt="Youth MPs Football Tournament flyer"

@@ -1,16 +1,6 @@
 <script setup>import SiteLayout from '../layouts/SiteLayout.vue'</script>
 <template>
   <SiteLayout>
-    <section class="bg-institutional-900 py-20 text-white">
-      <div class="container-site">
-        <p class="eyebrow text-gold-400">About the institution</p>
-        <h1 class="font-display text-5xl text-white">About Youth Parliament</h1>
-        <p class="mt-5 max-w-2xl text-lg text-white/75">
-          A credible platform for youth leadership, advocacy and accountable community participation.
-        </p>
-      </div>
-    </section>
-
     <section class="section-pad">
       <div class="container-site grid gap-12 lg:grid-cols-2">
         <div>

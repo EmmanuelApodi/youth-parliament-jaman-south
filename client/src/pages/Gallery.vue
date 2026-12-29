@@ -12,7 +12,7 @@
     </section>
 
     <!-- Football Tournament feature -->
-    <section class="section-pad bg-stone-100">
+    <section class="pt-8 pb-16 bg-stone-100">
       <div class="container-site">
         <!-- Image and initial content side by side -->
         <div class="grid gap-12 lg:grid-cols-2 lg:items-center">

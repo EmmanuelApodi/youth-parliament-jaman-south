@@ -26,7 +26,7 @@
           </div>
           
           <!-- Title and opening content -->
-          <div class="flex flex-col">
+          <div class="flex flex-col mt-8">
             <div>
               <p class="eyebrow text-gold-400">Past Event</p>
               <h2 class="font-display text-3xl font-bold leading-tight text-institutional-900 sm:text-4xl">

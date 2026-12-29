@@ -66,7 +66,7 @@
     </section>
 
     <!-- Tournament photo grid — add real photos to public/images/gallery/ -->
-    <section class="section-pad">
+    <section class="pt-8 pb-16">
       <div class="container-site">
         <p class="eyebrow text-gold-400">Football Tournament</p>
         <h2 class="font-display text-4xl text-institutional-900">

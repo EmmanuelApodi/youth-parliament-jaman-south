@@ -1,13 +1,9 @@
 <script setup>import SiteLayout from '../layouts/SiteLayout.vue'</script>
 <template>
   <SiteLayout>
-    <section class="bg-institutional-900 py-20 text-white">
-      <div class="container-site">
-        <p class="eyebrow text-gold-400">Programs & Activities</p>
-        <h1 class="font-display text-5xl">Engaging, learning and serving.</h1>
-        <p class="mt-4 max-w-2xl text-lg text-white/75">
-          Discover our initiatives that empower young leaders through sports, community service, and civic engagement.
-        </p>
+    <section class="bg-institutional-900 py-12 text-white">
+      <div class="container-site text-center">
+        <h1 class="font-display text-5xl sm:text-6xl">Programs and Activities</h1>
       </div>
     </section>
 

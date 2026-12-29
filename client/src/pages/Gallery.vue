@@ -69,10 +69,10 @@
     <section class="section-pad">
       <div class="container-site">
         <p class="eyebrow text-gold-400">Football Tournament</p>
-        <h2 class="font-display text-4xl mb-6 text-institutional-900">
+        <h2 class="font-display text-4xl text-institutional-900">
           Highlights from the Youth MPs Football Tournament
         </h2>
-        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           <img 
             v-for="n in 9" 
             :key="n" 

@@ -28,7 +28,7 @@
               <h2 class="font-display text-3xl font-bold leading-tight text-institutional-900 sm:text-4xl">
                 Youth MPs Football Tournament
               </h2>
-              <div class="mt-6 space-y-4 leading-8 text-stone-600">
+              <div class="mt-6 space-y-4 leading-8 text-stone-600 text-justify">
                 <p class="font-semibold text-institutional-900">
                   Youth MP's Football Tournament Promotes Unity and Talent in Jaman South
                 </p>
@@ -44,7 +44,7 @@
         </div>
         
         <!-- Remaining content spans full width below -->
-        <div class="mt-10 max-w-5xl mx-auto space-y-4 leading-8 text-stone-600">
+        <div class="mt-10 max-w-5xl mx-auto space-y-4 leading-8 text-stone-600 text-justify">
           <p>
             The event was graced by Ogyeamansa Nana Kwaku Ferka I (Sebreni Hene) as Guest of Honour, alongside representatives of the Member of Parliament for Jaman South and the Chairman of the Constituency Football Committee, Akwasi Benkai Junior.
           </p>

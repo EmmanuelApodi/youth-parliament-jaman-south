@@ -1,7 +1,7 @@
 <script setup>import SiteLayout from '../layouts/SiteLayout.vue'</script>
 <template>
   <SiteLayout>
-    <section class="bg-institutional-900 py-20 text-white">
+    <section class="bg-institutional-900 py-12 text-white">
       <div class="container-site text-center">
         <p class="eyebrow text-gold-400">Media Gallery</p>
         <h1 class="font-display text-5xl text-white">Moments of impact</h1>

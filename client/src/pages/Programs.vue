@@ -44,7 +44,7 @@
         </div>
         
         <!-- Remaining content spans full width below -->
-        <div class="mt-10 max-w-5xl mx-auto space-y-4 leading-8 text-stone-600 text-justify">
+        <div class="mt-6 max-w-5xl mx-auto space-y-4 leading-8 text-stone-600 text-justify">
           <p>
             The event was graced by Ogyeamansa Nana Kwaku Ferka I (Sebreni Hene) as Guest of Honour, alongside representatives of the Member of Parliament for Jaman South and the Chairman of the Constituency Football Committee, Akwasi Benkai Junior.
           </p>

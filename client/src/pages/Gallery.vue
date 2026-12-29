@@ -2,10 +2,10 @@
 <template>
   <SiteLayout>
     <section class="bg-institutional-900 py-20 text-white">
-      <div class="container-site">
+      <div class="container-site text-center">
         <p class="eyebrow text-gold-400">Media Gallery</p>
         <h1 class="font-display text-5xl text-white">Moments of impact</h1>
-        <p class="mt-4 max-w-2xl text-lg text-white/75">
+        <p class="mt-4 mx-auto max-w-2xl text-lg text-white/75">
           Photos and highlights from Youth Parliament events and activities across Jaman South.
         </p>
       </div>

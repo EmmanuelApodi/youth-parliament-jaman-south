@@ -128,7 +128,7 @@ const operationTeam = [
 
     <section id="operation-team" class="section-pad">
       <div class="container-site">
-        <div>
+        <div class="text-center">
           <p class="eyebrow">Executive Committee</p>
           <h2 class="font-display text-3xl font-bold leading-tight text-institutional-900 sm:text-4xl lg:text-5xl">Operation Team</h2>
         </div>

@@ -35,10 +35,10 @@ const operationTeam = [
     imageUrl: '/images/executives/executive-11.jpg'
   },
   {
-    id: 'executive-09',
-    name: 'Akayeti Yaw Samuel',
+    id: 'executive-02',
+    name: 'Akayeti Ayine Barnabas',
     position: 'Constituency Coordinator',
-    imageUrl: '/images/executives/executive-09.jpg'
+    imageUrl: '/images/executives/executive-02.jpg'
   },
   {
     id: 'executive-08',
@@ -51,6 +51,12 @@ const operationTeam = [
     name: 'Yeboah Michael',
     position: 'Organizer',
     imageUrl: '/images/executives/executive-05.jpg'
+  },
+  {
+    id: 'executive-09',
+    name: 'Akayeti Yaw Samuel',
+    position: 'Deputy Organizer',
+    imageUrl: '/images/executives/executive-09.jpg'
   },
   {
     id: 'executive-06',
@@ -81,12 +87,6 @@ const operationTeam = [
     name: 'Rahma Hussein',
     position: 'Chair, Publicity Committee',
     imageUrl: '/images/executives/executive-12.jpg'
-  },
-  {
-    id: 'executive-02',
-    name: 'Akayeti Ayine Barnabas',
-    position: 'Member, Publicity Committee',
-    imageUrl: '/images/executives/executive-02.jpg'
   }
 ]
 </script>
